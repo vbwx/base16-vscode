@@ -1,0 +1,951 @@
+{
+    "name": "base16-vscode",
+    "displayName": "Base16 Themes",
+    "description": "Base16 themes for VS code",
+    "version": "1.0.0",
+    "publisher": "vbwx",
+    "keywords": [
+        "base16",
+        "dark",
+        "light"
+    ],
+    "engines": {
+        "vscode": "^1.134.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "homepage": "https://github.com/vbwx/base16-vscode",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/vbwx/base16-vscode.git"
+    },
+    "bugs": {
+        "url": "https://github.com/vbwx/base16-vscode/issues"
+    },
+    "license": "See LICENSE",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Base16 Cupcake",
+                "uiTheme": "vs",
+                "path": "./themes/base16-cupcake.json"
+            },
+            {
+                "label": "Base16 Default Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-default-dark.json"
+            },
+            {
+                "label": "Base16 Default Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-default-light.json"
+            },
+            {
+                "label": "Base16 Eighties",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-eighties.json"
+            },
+            {
+                "label": "Base16 Mocha",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-mocha.json"
+            },
+            {
+                "label": "Base16 Ocean",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-ocean.json"
+            },
+            {
+                "label": "Base16 Apprentice",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-apprentice.json"
+            },
+            {
+                "label": "Base16 Atelier Cave Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-cave-light.json"
+            },
+            {
+                "label": "Base16 Atelier Cave",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-cave.json"
+            },
+            {
+                "label": "Base16 Atelier Dune Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-dune-light.json"
+            },
+            {
+                "label": "Base16 Atelier Dune",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-dune.json"
+            },
+            {
+                "label": "Base16 Atelier Estuary Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-estuary-light.json"
+            },
+            {
+                "label": "Base16 Atelier Estuary",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-estuary.json"
+            },
+            {
+                "label": "Base16 Atelier Forest Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-forest-light.json"
+            },
+            {
+                "label": "Base16 Atelier Forest",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-forest.json"
+            },
+            {
+                "label": "Base16 Atelier Heath Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-heath-light.json"
+            },
+            {
+                "label": "Base16 Atelier Heath",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-heath.json"
+            },
+            {
+                "label": "Base16 Atelier Lakeside Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-lakeside-light.json"
+            },
+            {
+                "label": "Base16 Atelier Lakeside",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-lakeside.json"
+            },
+            {
+                "label": "Base16 Atelier Plateau Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-plateau-light.json"
+            },
+            {
+                "label": "Base16 Atelier Plateau",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-plateau.json"
+            },
+            {
+                "label": "Base16 Atelier Savanna Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-savanna-light.json"
+            },
+            {
+                "label": "Base16 Atelier Savanna",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-savanna.json"
+            },
+            {
+                "label": "Base16 Atelier Seaside Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-seaside-light.json"
+            },
+            {
+                "label": "Base16 Atelier Seaside",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-seaside.json"
+            },
+            {
+                "label": "Base16 Atelier Sulphurpool Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-atelier-sulphurpool-light.json"
+            },
+            {
+                "label": "Base16 Atelier Sulphurpool",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atelier-sulphurpool.json"
+            },
+            {
+                "label": "Base16 Atlas",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-atlas.json"
+            },
+            {
+                "label": "Base16 Black Metal (Bathory)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-bathory.json"
+            },
+            {
+                "label": "Base16 Black Metal (Burzum)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-burzum.json"
+            },
+            {
+                "label": "Base16 Black Metal (Dark Funeral)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-dark-funeral.json"
+            },
+            {
+                "label": "Base16 Black Metal (Gorgoroth)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-gorgoroth.json"
+            },
+            {
+                "label": "Base16 Black Metal (Immortal)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-immortal.json"
+            },
+            {
+                "label": "Base16 Black Metal (Khold)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-khold.json"
+            },
+            {
+                "label": "Base16 Black Metal (Marduk)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-marduk.json"
+            },
+            {
+                "label": "Base16 Black Metal (Mayhem)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-mayhem.json"
+            },
+            {
+                "label": "Base16 Black Metal (Nile)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-nile.json"
+            },
+            {
+                "label": "Base16 Black Metal (Venom)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal-venom.json"
+            },
+            {
+                "label": "Base16 Black Metal",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-black-metal.json"
+            },
+            {
+                "label": "Base16 Brogrammer",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-brogrammer.json"
+            },
+            {
+                "label": "Base16 Brush Trees Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-brush-trees-dark.json"
+            },
+            {
+                "label": "Base16 Brush Trees",
+                "uiTheme": "vs",
+                "path": "./themes/base16-brush-trees.json"
+            },
+            {
+                "label": "Base16 Circus",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-circus.json"
+            },
+            {
+                "label": "Base16 Classic Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-classic-dark.json"
+            },
+            {
+                "label": "Base16 Classic Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-classic-light.json"
+            },
+            {
+                "label": "Base16 Codeschool",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-codeschool.json"
+            },
+            {
+                "label": "Base16 Colors",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-colors.json"
+            },
+            {
+                "label": "Base16 Cupertino",
+                "uiTheme": "vs",
+                "path": "./themes/base16-cupertino.json"
+            },
+            {
+                "label": "Base16 Darcula",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-darcula.json"
+            },
+            {
+                "label": "Base16 darkmoss",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-darkmoss.json"
+            },
+            {
+                "label": "Base16 Dark Violet",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-dark-violet.json"
+            },
+            {
+                "label": "Base16 DanQing Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-danqing-light.json"
+            },
+            {
+                "label": "Base16 DanQing",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-danqing.json"
+            },
+            {
+                "label": "Base16 dirtysea",
+                "uiTheme": "vs",
+                "path": "./themes/base16-dirtysea.json"
+            },
+            {
+                "label": "Base16 Dracula",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-dracula.json"
+            },
+            {
+                "label": "Base16 Edge Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-edge-dark.json"
+            },
+            {
+                "label": "Base16 Edge Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-edge-light.json"
+            },
+            {
+                "label": "Base16 Equilibrium Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-equilibrium-dark.json"
+            },
+            {
+                "label": "Base16 Equilibrium Gray Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-equilibrium-gray-dark.json"
+            },
+            {
+                "label": "Base16 Equilibrium Gray Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-equilibrium-gray-light.json"
+            },
+            {
+                "label": "Base16 Equilibrium Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-equilibrium-light.json"
+            },
+            {
+                "label": "Base16 Decaf",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-decaf.json"
+            },
+            {
+                "label": "Base16 Espresso",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-espresso.json"
+            },
+            {
+                "label": "Base16 Eva Darken",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-eva-darken.json"
+            },
+            {
+                "label": "Base16 Eva Dim",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-eva-dim.json"
+            },
+            {
+                "label": "Base16 Eva",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-eva.json"
+            },
+            {
+                "label": "Base16 Framer",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-framer.json"
+            },
+            {
+                "label": "Base16 Fruit Soda",
+                "uiTheme": "vs",
+                "path": "./themes/base16-fruit-soda.json"
+            },
+            {
+                "label": "Base16 Gigavolt",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gigavolt.json"
+            },
+            {
+                "label": "Base16 Github",
+                "uiTheme": "vs",
+                "path": "./themes/base16-github.json"
+            },
+            {
+                "label": "Base16 Gruber",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gruber.json"
+            },
+            {
+                "label": "Base16 Gruvbox dark, hard",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gruvbox-dark-hard.json"
+            },
+            {
+                "label": "Base16 Gruvbox dark, medium",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gruvbox-dark-medium.json"
+            },
+            {
+                "label": "Base16 Gruvbox dark, pale",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gruvbox-dark-pale.json"
+            },
+            {
+                "label": "Base16 Gruvbox dark, soft",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-gruvbox-dark-soft.json"
+            },
+            {
+                "label": "Base16 Gruvbox light, hard",
+                "uiTheme": "vs",
+                "path": "./themes/base16-gruvbox-light-hard.json"
+            },
+            {
+                "label": "Base16 Gruvbox light, medium",
+                "uiTheme": "vs",
+                "path": "./themes/base16-gruvbox-light-medium.json"
+            },
+            {
+                "label": "Base16 Gruvbox light, soft",
+                "uiTheme": "vs",
+                "path": "./themes/base16-gruvbox-light-soft.json"
+            },
+            {
+                "label": "Base16 Hardcore",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-hardcore.json"
+            },
+            {
+                "label": "Base16 Heetch Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-heetch-light.json"
+            },
+            {
+                "label": "Base16 Heetch Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-heetch-dark.json"
+            },
+            {
+                "label": "Base16 Helios",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-helios.json"
+            },
+            {
+                "label": "Base16 Horizon Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-horizon-dark.json"
+            },
+            {
+                "label": "Base16 Horizon Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-horizon-light.json"
+            },
+            {
+                "label": "Base16 Horizon Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-horizon-dark.json"
+            },
+            {
+                "label": "Base16 Horizon Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-horizon-light.json"
+            },
+            {
+                "label": "Base16 Humanoid dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-humanoid-dark.json"
+            },
+            {
+                "label": "Base16 Humanoid light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-humanoid-light.json"
+            },
+            {
+                "label": "Base16 Icy Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-icy-dark.json"
+            },
+            {
+                "label": "Base16 Kimber",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-kimber.json"
+            },
+            {
+                "label": "Base16 Materia",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-materia.json"
+            },
+            {
+                "label": "Base16 Material Darker",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-material-darker.json"
+            },
+            {
+                "label": "Base16 Material Lighter",
+                "uiTheme": "vs",
+                "path": "./themes/base16-material-lighter.json"
+            },
+            {
+                "label": "Base16 Material Palenight",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-material-palenight.json"
+            },
+            {
+                "label": "Base16 Material",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-material.json"
+            },
+            {
+                "label": "Base16 Material Vivid",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-material-vivid.json"
+            },
+            {
+                "label": "Base16 Mellow Purple",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-mellow-purple.json"
+            },
+            {
+                "label": "Base16 Mexico Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-mexico-light.json"
+            },
+            {
+                "label": "Base16 Nebula",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-nebula.json"
+            },
+            {
+                "label": "Base16 Nord",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-nord.json"
+            },
+            {
+                "label": "Base16 Nova",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-nova.json"
+            },
+            {
+                "label": "Base16 OneDark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-onedark.json"
+            },
+            {
+                "label": "Base16 One Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-one-light.json"
+            },
+            {
+                "label": "Base16 Outrun Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-outrun-dark.json"
+            },
+            {
+                "label": "Base16 PaperColor Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-papercolor-dark.json"
+            },
+            {
+                "label": "Base16 PaperColor Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-papercolor-light.json"
+            },
+            {
+                "label": "Base16 Pasque",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-pasque.json"
+            },
+            {
+                "label": "Base16 pinky",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-pinky.json"
+            },
+            {
+                "label": "Base16 Porple",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-porple.json"
+            },
+            {
+                "label": "Base16 Rebecca",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-rebecca.json"
+            },
+            {
+                "label": "Base16 Rosé Pine Dawn",
+                "uiTheme": "vs",
+                "path": "./themes/base16-rose-pine-dawn.json"
+            },
+            {
+                "label": "Base16 Rosé Pine Moon",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-rose-pine-moon.json"
+            },
+            {
+                "label": "Base16 Rosé Pine",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-rose-pine.json"
+            },
+            {
+                "label": "Base16 Sagelight",
+                "uiTheme": "vs",
+                "path": "./themes/base16-sagelight.json"
+            },
+            {
+                "label": "Base16 Sakura",
+                "uiTheme": "vs",
+                "path": "./themes/base16-sakura.json"
+            },
+            {
+                "label": "Base16 Sandcastle",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-sandcastle.json"
+            },
+            {
+                "label": "Base16 Shades of Purple",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-shades-of-purple.json"
+            },
+            {
+                "label": "Base16 Silk Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-silk-dark.json"
+            },
+            {
+                "label": "Base16 Silk Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-silk-light.json"
+            },
+            {
+                "label": "Base16 Snazzy",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-snazzy.json"
+            },
+            {
+                "label": "Base16 Solar Flare Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-solar-flare-light.json"
+            },
+            {
+                "label": "Base16 Solar Flare",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-solar-flare.json"
+            },
+            {
+                "label": "Base16 Solarized Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-solarized-dark.json"
+            },
+            {
+                "label": "Base16 Solarized Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-solarized-light.json"
+            },
+            {
+                "label": "Base16 summercamp",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-summercamp.json"
+            },
+            {
+                "label": "Base16 Summerfruit Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-summerfruit-dark.json"
+            },
+            {
+                "label": "Base16 Summerfruit Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-summerfruit-light.json"
+            },
+            {
+                "label": "Base16 Synth Midnight Terminal Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-synth-midnight-terminal-dark.json"
+            },
+            {
+                "label": "Base16 Synth Midnight Terminal Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-synth-midnight-terminal-light.json"
+            },
+            {
+                "label": "Base16 Tango",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-tango.json"
+            },
+            {
+                "label": "Base16 tender",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-tender.json"
+            },
+            {
+                "label": "Base16 Tomorrow Night",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-tomorrow-night.json"
+            },
+            {
+                "label": "Base16 Tomorrow",
+                "uiTheme": "vs",
+                "path": "./themes/base16-tomorrow.json"
+            },
+            {
+                "label": "Base16 Twilight",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-twilight.json"
+            },
+            {
+                "label": "Base16 Unikitty Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-unikitty-dark.json"
+            },
+            {
+                "label": "Base16 Unikitty Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-unikitty-light.json"
+            },
+            {
+                "label": "Base16 Vice Alt",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-vice-alt.json"
+            },
+            {
+                "label": "Base16 Vice Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-vice-dark.json"
+            },
+            {
+                "label": "Base16 vulcan",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-vulcan.json"
+            },
+            {
+                "label": "Base16 Windows 10 Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-windows-10-light.json"
+            },
+            {
+                "label": "Base16 Windows 10",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-windows-10.json"
+            },
+            {
+                "label": "Base16 Windows 95 Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-windows-95-light.json"
+            },
+            {
+                "label": "Base16 Windows 95",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-windows-95.json"
+            },
+            {
+                "label": "Base16 Windows High Contrast Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-windows-high-contrast-light.json"
+            },
+            {
+                "label": "Base16 Windows High Contrast",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-windows-high-contrast.json"
+            },
+            {
+                "label": "Base16 Windows NT Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-windows-nt-light.json"
+            },
+            {
+                "label": "Base16 Windows NT",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-windows-nt.json"
+            },
+            {
+                "label": "Base16 Woodland",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-woodland.json"
+            },
+            {
+                "label": "Base16 XCode Dusk",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-xcode-dusk.json"
+            },
+            {
+                "label": "Base16 Zenburn",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-zenburn.json"
+            },
+            {
+                "label": "Base16 3024",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-3024.json"
+            },
+            {
+                "label": "Base16 Apathy",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-apathy.json"
+            },
+            {
+                "label": "Base16 Ashes",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-ashes.json"
+            },
+            {
+                "label": "Base16 Bespin",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-bespin.json"
+            },
+            {
+                "label": "Base16 Brewer",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-brewer.json"
+            },
+            {
+                "label": "Base16 Bright",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-bright.json"
+            },
+            {
+                "label": "Base16 Chalk",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-chalk.json"
+            },
+            {
+                "label": "Base16 Darktooth",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-darktooth.json"
+            },
+            {
+                "label": "Base16 Embers",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-embers.json"
+            },
+            {
+                "label": "Base16 Flat",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-flat.json"
+            },
+            {
+                "label": "Base16 Google Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-google-dark.json"
+            },
+            {
+                "label": "Base16 Google Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-google-light.json"
+            },
+            {
+                "label": "Base16 Grayscale Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-grayscale-dark.json"
+            },
+            {
+                "label": "Base16 Grayscale Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-grayscale-light.json"
+            },
+            {
+                "label": "Base16 Green Screen",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-green-screen.json"
+            },
+            {
+                "label": "Base16 Harmonic16 Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-harmonic16-dark.json"
+            },
+            {
+                "label": "Base16 Harmonic16 Light",
+                "uiTheme": "vs",
+                "path": "./themes/base16-harmonic16-light.json"
+            },
+            {
+                "label": "Base16 Hopscotch",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-hopscotch.json"
+            },
+            {
+                "label": "Base16 IR Black",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-ir-black.json"
+            },
+            {
+                "label": "Base16 Isotope",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-isotope.json"
+            },
+            {
+                "label": "Base16 Macintosh",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-macintosh.json"
+            },
+            {
+                "label": "Base16 Marrakesh",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-marrakesh.json"
+            },
+            {
+                "label": "Base16 Monokai",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-monokai.json"
+            },
+            {
+                "label": "Base16 OceanicNext",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-oceanicnext.json"
+            },
+            {
+                "label": "Base16 Paraiso",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-paraiso.json"
+            },
+            {
+                "label": "Base16 PhD",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-phd.json"
+            },
+            {
+                "label": "Base16 Pico",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-pico.json"
+            },
+            {
+                "label": "Base16 Pop",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-pop.json"
+            },
+            {
+                "label": "Base16 Railscasts",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-railscasts.json"
+            },
+            {
+                "label": "Base16 Seti UI",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-seti-ui.json"
+            },
+            {
+                "label": "Base16 Shapeshifter",
+                "uiTheme": "vs",
+                "path": "./themes/base16-shapeshifter.json"
+            },
+            {
+                "label": "Base16 Spacemacs",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-spacemacs.json"
+            },
+            {
+                "label": "Base16 London Tube",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-london-tube.json"
+            },
+            {
+                "label": "Base16 Demo",
+                "uiTheme": "vs-dark",
+                "path": "./themes/base16-demo.json"
+            }
+        ]
+    }
+}

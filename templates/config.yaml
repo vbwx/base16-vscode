@@ -1,0 +1,4 @@
+default: 
+    extension: .json
+    output: themes
+    package-file: package.json
